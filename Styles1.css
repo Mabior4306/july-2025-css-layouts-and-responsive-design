@@ -1,0 +1,112 @@
+/* ===== Base Reset and Typography ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ===== Header Styling ===== */
+.site-header {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* ===== Navigation Bar ===== */
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  background-color: #333;
+  flex-wrap: wrap;
+}
+
+.nav-bar a {
+  color: white;
+  padding: 15px 20px;
+  text-decoration: none;
+}
+
+.nav-bar a:hover {
+  background-color: #575757;
+}
+
+/* ===== Main Content Styling ===== */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* ===== Intro Section using Flexbox ===== */
+.intro {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Grid Section ===== */
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.grid-item {
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ===== Responsive Design: Mobile First Approach ===== */
+
+/* Tablets and up */
+@media (min-width: 600px) {
+  .intro {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .intro p {
+    max-width: 60%;
+  }
+}
+
+/* Desktops and up */
+@media (min-width: 900px) {
+  .main-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .intro, .grid-section {
+    flex: 1;
+  }
+
+  .intro {
+    margin-right: 20px;
+  }
+}
